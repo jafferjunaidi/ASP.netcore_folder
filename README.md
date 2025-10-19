@@ -1,2 +1,2 @@
-# ASP.netcore_folder
+# ASP.NetCore_folder
 
